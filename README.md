@@ -1,0 +1,1 @@
+# Detection_Of_Skin_Diseases

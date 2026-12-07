@@ -1,0 +1,193 @@
+{
+  "dogs": [
+    {
+      "breed": "french_bulldog",
+      "disease": "demodicosis",
+      "ageGroup": "under2",
+      "association": "increased",
+      "oddsRatio": 5.07,
+      "confidenceInterval": [ 3.37, 7.63 ],
+      "source": "ONeill2020",
+      "usableForBayesian": true
+    },
+    {
+      "breed": "staffordshire_bullterrier",
+      "disease": "demodicosis",
+      "ageGroup": "under2",
+      "association": "increased",
+      "oddsRatio": 7.11,
+      "confidenceInterval": [ 5.65, 8.93 ],
+      "source": "ONeill2020",
+      "usableForBayesian": true
+    },
+    {
+      "breed": "pug",
+      "disease": "demodicosis",
+      "ageGroup": "under2",
+      "association": "increased",
+      "oddsRatio": 5.41,
+      "confidenceInterval": [ 3.87, 7.55 ],
+      "source": "ONeill2020",
+      "usableForBayesian": true
+    },
+    {
+      "breed": "boxer",
+      "disease": "demodicosis",
+      "ageGroup": "under2",
+      "association": "increased",
+      "oddsRatio": 2.04,
+      "confidenceInterval": [ 1.03, 4.04 ],
+      "source": "ONeill2020",
+      "usableForBayesian": true
+    },
+    {
+      "breed": "labrador_retriever",
+      "disease": "demodicosis",
+      "ageGroup": "under2",
+      "association": "decreased",
+      "oddsRatio": 0.32,
+      "confidenceInterval": [ 0.16, 0.64 ],
+      "source": "ONeill2020",
+      "usableForBayesian": true
+    },
+    {
+      "breed": "german_shepherd",
+      "disease": "demodicosis",
+      "ageGroup": "under2",
+      "association": "decreased",
+      "oddsRatio": 0.42,
+      "confidenceInterval": [ 0.15, 1.13 ],
+      "source": "ONeill2020",
+      "usableForBayesian": false
+    },
+    {
+      "breed": "chihuahua",
+      "disease": "demodicosis",
+      "ageGroup": "under2",
+      "association": "decreased",
+      "oddsRatio": 0.48,
+      "confidenceInterval": [ 0.24, 0.94 ],
+      "source": "ONeill2020",
+      "usableForBayesian": true
+    },
+    {
+      "breed": "lhasa",
+      "disease": "demodicosis",
+      "ageGroup": "under2",
+      "association": "decreased",
+      "oddsRatio": 0.13,
+      "confidenceInterval": [ 0.02, 0.97 ],
+      "source": "ONeill2020",
+      "usableForBayesian": true
+    },
+    {
+      "breed": "shih-tzu",
+      "disease": "demodicosis",
+      "ageGroup": "under2",
+      "association": "decreased",
+      "oddsRatio": 0.44,
+      "confidenceInterval": [ 0.22, 0.87 ],
+      "source": "ONeill2020",
+      "usableForBayesian": true
+    },
+    {
+      "breed": "west_highland_white_terrier",
+      "disease": "demodicosis",
+      "ageGroup": "over4",
+      "association": "increased",
+      "oddsRatio": 9.0,
+      "confidenceInterval": [ 4.0, 17.0 ],
+      "source": "ONeill2020",
+      "usableForBayesian": true
+    },
+    {
+      "breed": "pug",
+      "disease": "demodicosis",
+      "ageGroup": "over4",
+      "association": "increased",
+      "oddsRatio": 5.0,
+      "confidenceInterval": [ 1.0, 24.0 ],
+      "source": "ONeill2020",
+      "usableForBayesian": true
+    },
+    {
+      "breed": "boxer",
+      "disease": "demodicosis",
+      "ageGroup": "over4",
+      "association": "increased",
+      "oddsRatio": 4.0,
+      "confidenceInterval": [ 1.0, 12.0 ],
+      "source": "ONeill2020",
+      "usableForBayesian": true
+    },
+    {
+      "breed": "border_terrier",
+      "disease": "demodicosis",
+      "ageGroup": "over4",
+      "association": "increased",
+      "oddsRatio": 4.0,
+      "confidenceInterval": [ 1.0, 13.0 ],
+      "source": "ONeill2020",
+      "usableForBayesian": true
+    },
+    {
+      "breed": "shih-tzu",
+      "disease": "demodicosis",
+      "ageGroup": "over4",
+      "association": "increased",
+      "oddsRatio": 15.0,
+      "confidenceInterval": [ 8.0, 30.0 ],
+      "source": "ONeill2020",
+      "usableForBayesian": true
+    },
+    {
+      "breed": "american_staffordshire_terrier",
+      "disease": "demodicosis",
+      "ageGroup": "under2",
+      "association": "increased",
+      "oddsRatio": 35.6,
+      "confidenceInterval": null,
+      "source": "Plant2011",
+      "usableForBayesian": false
+    },
+    {
+      "breed": "staffordshire_bullterrier",
+      "disease": "demodicosis",
+      "ageGroup": "under2",
+      "association": "increased",
+      "oddsRatio": 17.1,
+      "confidenceInterval": null,
+      "source": "Plant2011",
+      "usableForBayesian": false
+    }
+  ],
+  "cats": [
+    {
+      "breed": "British Shorthair",
+      "disease": "ringworm",
+      "association": "observed_higher_frequency",
+      "sampleCases": 10,
+      "sampleTotal": 39,
+      "source": "Colombo2026",
+      "usableForBayesian": false
+    },
+    {
+      "breed": "Exotic Shorthair",
+      "disease": "ringworm",
+      "association": "observed_higher_frequency",
+      "sampleCases": 2,
+      "sampleTotal": 22,
+      "source": "Colombo2026",
+      "usableForBayesian": false
+    },
+    {
+      "breed": "Scottish Fold",
+      "disease": "ringworm",
+      "association": "observed_higher_frequency",
+      "sampleCases": 2,
+      "sampleTotal": 20,
+      "source": "Colombo2026",
+      "usableForBayesian": false
+    }
+  ]
+}
